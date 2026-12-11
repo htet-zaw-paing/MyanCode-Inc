@@ -1,58 +1,93 @@
-# MYANCODE INC.
+<div align="center">
+  <img src="https://www.myancode.com/favicon.png" alt="MyanCode Logo" width="88">
 
-## OFFICIAL SUPPORT & ESCALATION GUIDE
+  <h1>Support & Help</h1>
 
-**Document Reference:** MC-SUP-POL-2026-V1  
-**Effective Date:** December 12, 2026  
-**Organization:** MyanCode Inc. (https://www.myancode.com), Yangon, Republic of the Union of Myanmar  
-**Support Contact:** hello@myancode.com  
+  <p><strong>Dedicated Client Assistance & Technical Resources.</strong></p>
 
----
+  <p>
+    Fast answers, clear documentation, and direct engineering support.
+    <br>
+    Here whenever your business needs us.
+  </p>
 
-### 1. OFFICIAL SUPPORT CHANNELS
+  <p>
+    <a href="https://www.myancode.com/help/">Help Center</a> ·
+    <a href="https://www.myancode.com/faq/">FAQ</a> ·
+    <a href="https://www.myancode.com/docs/guides/">Guides</a> ·
+    <a href="mailto:hello@myancode.com">Email</a>
+  </p>
 
-To ensure your inquiry reaches the appropriate team and receives a timely response, please use the designated official MyanCode channels below rather than opening general support tickets on GitHub:
-
-| Inquiry Category | Official Channel |
-| :--- | :--- |
-| **Documentation & Setup Guides** | https://www.myancode.com/docs/guides/ |
-| **Help Center & Knowledge Base** | https://www.myancode.com/help/ |
-| **Frequently Asked Questions (FAQ)** | https://www.myancode.com/faq/ |
-| **Project Inquiries & Appointments** | https://www.myancode.com/contact-us/ |
-| **Billing, Licensing & Account Support** | `hello@myancode.com` |
-| **Legal, Privacy & Refund Policies** | https://www.myancode.com/legal/ |
-| **Community Discussions & Q&A** | https://www.myancode.com/marketplace/ |
-
-### 2. APPROPRIATE USE OF GITHUB ISSUES
-
-This public GitHub repository is maintained for public documentation, release tracking, and platform transparency.
-
-**Appropriate for GitHub Issues:**
-* Reproducible bugs on public MyanCode web pages or official mobile APK releases;
-* Documentation typos, broken links, or clarity improvements;
-* General feature suggestions for the MyanCode platform or public tools.
-
-**NOT Appropriate for GitHub Issues (Use Official Support Instead):**
-* Account access issues, password resets, or profile verification;
-* Payment confirmations, invoices, subscription plans, or refund requests;
-* Private client project deliverables, custom quotes, or confidential business inquiries;
-* Security vulnerabilities (please follow our [Security Policy](./SECURITY.md) and email `hello@myancode.com` privately).
-
-*Note: Any GitHub Issue containing sensitive personal data, payment receipts, credentials, or confidential client details will be immediately closed and redacted to protect user privacy.*
-
-### 3. SUPPORT TIERS AND SERVICE EXPECTATIONS
-
-* **Standard & General Inquiries:** Handled on a best-effort basis during standard Myanmar Time (MMT / UTC+6:30) business hours via `hello@myancode.com` and our Help Center.
-* **Commercial Template & Service Clients:** Covered in accordance with the applicable [Template Policy](https://www.myancode.com/legal/#template-policy) and [Service Policy](https://www.myancode.com/legal/#service-policy).
-* **Active Maintenance & Enterprise Plans:** Clients with an active Maintenance Plan or Enterprise SLA receive priority routing, dedicated engineering escalation, and response commitments as specified in their executed Statement of Work (SOW) or [Maintenance Policy](https://www.myancode.com/legal/#maintenance-policy).
-
-### 4. PREPARING A SUPPORT REQUEST
-
-When contacting `hello@myancode.com`, please include:
-1. Your registered account email or Order / Invoice Reference ID (if applicable);
-2. The specific product, template, service, or URL involved;
-3. A concise summary of the issue, including browser/device details and screenshots where helpful.
+  <img src="https://img.shields.io/badge/DOC%20REF-MC--SUP--2026--V1-111111?style=for-the-badge" alt="Document Reference">
+  <img src="https://img.shields.io/badge/SUPPORT-DIRECT%20%26%20DOCS-111111?style=for-the-badge" alt="Support Channels">
+  <img src="https://img.shields.io/badge/RESPONSE-1--2%20BUSINESS%20DAYS-111111?style=for-the-badge" alt="Response SLA">
+</div>
 
 ---
 
-Copyright (c) 2026 MyanCode Inc. All Rights Reserved.
+## Official Support Channels
+
+For the fastest resolution, please direct your inquiry to the appropriate official channel below rather than opening a GitHub Issue.
+
+| Inquiry Type | Official Channel | Best For |
+| :--- | :--- | :--- |
+| **Self-Service Knowledge Base** | [MyanCode Help Center](https://www.myancode.com/help/) | Account setup, orders, and platform navigation |
+| **Common Questions** | [Frequently Asked Questions](https://www.myancode.com/faq/) | Pricing, plans, turnaround times, and policies |
+| **Step-by-Step Tutorials** | [Documentation & Guides](https://www.myancode.com/docs/guides/) | Technical walkthroughs and template usage |
+| **Project & Sales Consultations** | [Contact & Appointment](https://www.myancode.com/contact-us/#appointment) | Custom websites, enterprise packages, and quotes |
+| **Billing, Account & Private Support** | `hello@myancode.com` | Invoices, refunds, license keys, and client SLA tickets |
+| **Community Discussions** | [MyanCode Community](https://www.myancode.com/marketplace/) | General developer Q&A, snippets, and peer help |
+
+---
+
+## Using GitHub Issues Properly
+
+To keep this public repository organized and protect your privacy:
+
+- **Appropriate for GitHub Issues** — Public bug reports on official releases (e.g., Android APK downloads), broken public documentation links, or general feature suggestions.
+- **Not Appropriate for GitHub Issues** — Account credentials, payment receipts, billing disputes, private client project details, or security vulnerabilities.
+- **Security Issues** — Never post security bugs in public issues. Follow our private disclosure process in [`SECURITY.md`](./SECURITY.md).
+
+---
+
+## Support Scope & Response Expectations
+
+- **General & Pre-Sales Inquiries** — Typically answered within **1–2 business days** via `hello@myancode.com` or our Contact page.
+- **Active Maintenance & Enterprise Clients** — Prioritized according to the response times defined in your active Maintenance Plan or Service Level Agreement (SLA).
+- **Custom Engineering & Modifications** — Requests for bespoke features, third-party integrations, or modifications to licensed templates outside documented defects are handled as separate project engagements via [Contact & Appointment](https://www.myancode.com/contact-us/#appointment).
+- **Policy Reference** — All support, refund, and maintenance terms are governed by our [Legal & Service Policies](https://www.myancode.com/legal/).
+
+---
+
+## What to Include When Contacting Support
+
+Including the following details in your email to `hello@myancode.com` helps us resolve your request on the first reply:
+
+- **Registered Email / Order ID** — For purchases, templates, or active plans.
+- **Affected URL or Product Name** — Exact page link, template name, or app version.
+- **Clear Description** — What you expected to happen versus what actually occurred.
+- **Device & Browser** — e.g., macOS Safari, Windows Chrome, iOS, or Android version (plus screenshots if applicable).
+
+---
+
+## Reach Our Team
+
+<div align="center">
+  <a href="https://www.myancode.com/help/">
+    <img src="https://img.shields.io/badge/HELP%20CENTER-VISIT%20NOW-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Help Center">
+  </a>
+  <a href="mailto:hello@myancode.com">
+    <img src="https://img.shields.io/badge/EMAIL-hello%40myancode.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Support Email">
+  </a>
+  <a href="https://www.myancode.com/contact-us/#appointment">
+    <img src="https://img.shields.io/badge/BOOK%20CONSULTATION-APPOINTMENT-111111?style=for-the-badge" alt="Book Consultation">
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub>© 2026 MyanCode Inc. All rights reserved.</sub>
+  <br>
+  <sub>Design. Develop. Dominate.</sub>
+</div>
