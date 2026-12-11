@@ -40,16 +40,6 @@ For the fastest resolution, please direct your inquiry to the appropriate offici
 
 ---
 
-## Using GitHub Issues Properly
-
-To keep this public repository organized and protect your privacy:
-
-- **Appropriate for GitHub Issues** — Public bug reports on official releases (e.g., Android APK downloads), broken public documentation links, or general feature suggestions.
-- **Not Appropriate for GitHub Issues** — Account credentials, payment receipts, billing disputes, private client project details, or security vulnerabilities.
-- **Security Issues** — Never post security bugs in public issues. Follow our private disclosure process in [`SECURITY.md`](./SECURITY.md).
-
----
-
 ## Support Scope & Response Expectations
 
 - **General & Pre-Sales Inquiries** — Typically answered within **1–2 business days** via `hello@myancode.com` or our Contact page.
